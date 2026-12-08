@@ -1,0 +1,4 @@
+interface:
+  display_name: "Oracle PL/SQL Code Review"
+  short_description: "Evidence-based Oracle PL/SQL reviews for correctness, safety, testing, and deployment"
+  brand_color: "#C74634"
